@@ -1,0 +1,5 @@
+{
+  "name": "MedPredict AI: Healthcare Diagnostic Suite",
+  "description": "An end-to-end medical prediction platform for PCOS, Diabetes, and Heart Disease, featuring ML model comparison, explainable AI, and clinical data analysis.",
+  "requestFramePermissions": []
+}
